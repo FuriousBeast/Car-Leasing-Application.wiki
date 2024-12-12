@@ -64,7 +64,8 @@
 <hr />
 <h2>API Endpoints</h2>
 <h3><strong>Car Management</strong></h3>
-<p>| HTTP Method | Endpoint                       | Roles               | Description                                      |
+<p>
+| HTTP Method | Endpoint                       | Roles               | Description                                      |
 |-------------|--------------------------------|---------------------|--------------------------------------------------|
 | POST        | <code>/cars/register</code>              | Admin, Owner        | Register a new car.                             |
 | PUT         | <code>/cars/update</code>                | Admin, Owner        | Update the status of a car.                     |
@@ -74,7 +75,8 @@
 | GET         | <code>/cars/getLeasedCars</code>         | All Users           | Fetch all currently leased cars.                |</p>
 <hr />
 <h3><strong>Lease Management</strong></h3>
-<p>| HTTP Method | Endpoint                       | Roles               | Description                                      |
+<p>
+| HTTP Method | Endpoint                       | Roles               | Description                                      |
 |-------------|--------------------------------|---------------------|--------------------------------------------------|
 | POST        | <code>/lease/startLease</code>           | Admin, Customer     | Start a lease for a car.                        |
 | POST        | <code>/lease/endLease</code>             | Admin, Customer     | End a lease for a car.                          |
